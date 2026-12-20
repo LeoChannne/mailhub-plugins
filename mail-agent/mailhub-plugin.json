@@ -1,0 +1,8 @@
+{
+  "id": "mail-agent",
+  "name": "Mail Agent",
+  "version": "0.1.0",
+  "description": "用 OpenAI 兼容接口对话查邮件、总结邮件、搜索、标记、移动、删除和起草/发送邮件；令牌用系统凭据加密保存，发信/移动/删除前需确认。",
+  "author": "MailHub",
+  "main": "index.js"
+}

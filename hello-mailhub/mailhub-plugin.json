@@ -1,0 +1,8 @@
+{
+  "id": "hello-mailhub",
+  "name": "问候 MailHub",
+  "version": "0.1.0",
+  "description": "示例插件：注册一条命令，向 MailHub 问个好，并记下打开过的邮件数。",
+  "author": "MailHub",
+  "main": "index.js"
+}
